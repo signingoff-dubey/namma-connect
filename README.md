@@ -64,4 +64,4 @@ For questions or feedback, please open an issue.
 
 ---
 
-Made with ❤️ for Bangalore Metro commuters
+Made with  ❤️ for Bangalore Metro commuters
